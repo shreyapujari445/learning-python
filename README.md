@@ -1,2 +1,2 @@
 # learning-python
-this project helps me to learning python 
+This repo represent my journey towards learning python, I have solve multiple realtime usecases here..
